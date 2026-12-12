@@ -45,8 +45,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 11 Aralçk 2026 Cuma 12:57:39
-   Lease Expires . . . . . . . . . . : 11 Aralçk 2026 Cuma 13:27:33
+   Lease Obtained. . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:17:15
+   Lease Expires . . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:47:15
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -66,8 +66,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 11 Aralçk 2026 Cuma 12:57:31
-   Lease Expires . . . . . . . . . . : 11 Aralçk 2026 Cuma 13:27:31
+   Lease Obtained. . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:17:15
+   Lease Expires . . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:47:15
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -86,10 +86,10 @@ Wireless LAN adapter Wi-Fi:
    DHCP Enabled. . . . . . . . . . . : Yes
    Autoconfiguration Enabled . . . . : Yes
    Link-local IPv6 Address . . . . . : fe80::dea7:aea8:f9f2:c933%6(Preferred) 
-   IPv4 Address. . . . . . . . . . . : 192.168.1.3(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.1.16(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 10 Aralçk 2026 Perüembe 18:21:04
-   Lease Expires . . . . . . . . . . : 12 Aralçk 2026 Cumartesi 12:57:33
+   Lease Obtained. . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:17:32
+   Lease Expires . . . . . . . . . . : 13 Aralçk 2026 Pazar 16:17:32
    Default Gateway . . . . . . . . . : fe80::1%6
                                        192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
