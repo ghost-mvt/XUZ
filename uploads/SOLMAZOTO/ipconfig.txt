@@ -45,8 +45,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:17:15
-   Lease Expires . . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:47:15
+   Lease Obtained. . . . . . . . . . : 13 Aralçk 2026 Pazar 15:34:55
+   Lease Expires . . . . . . . . . . : 13 Aralçk 2026 Pazar 16:04:55
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -66,8 +66,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:17:15
-   Lease Expires . . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:47:15
+   Lease Obtained. . . . . . . . . . : 13 Aralçk 2026 Pazar 15:34:55
+   Lease Expires . . . . . . . . . . : 13 Aralçk 2026 Pazar 16:04:55
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -89,7 +89,7 @@ Wireless LAN adapter Wi-Fi:
    IPv4 Address. . . . . . . . . . . : 192.168.1.16(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
    Lease Obtained. . . . . . . . . . : 12 Aralçk 2026 Cumartesi 16:17:32
-   Lease Expires . . . . . . . . . . : 13 Aralçk 2026 Pazar 16:17:32
+   Lease Expires . . . . . . . . . . : 14 Aralçk 2026 Pazartesi 15:35:00
    Default Gateway . . . . . . . . . : fe80::1%6
                                        192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
