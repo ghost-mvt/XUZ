@@ -45,8 +45,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 18 Aralçk 2026 Cuma 13:07:50
-   Lease Expires . . . . . . . . . . : 18 Aralçk 2026 Cuma 13:37:43
+   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:06:56
+   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:36:55
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -66,8 +66,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 18 Aralçk 2026 Cuma 13:07:42
-   Lease Expires . . . . . . . . . . : 18 Aralçk 2026 Cuma 13:37:42
+   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:06:56
+   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:36:55
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -88,8 +88,8 @@ Wireless LAN adapter Wi-Fi:
    Link-local IPv6 Address . . . . . : fe80::dea7:aea8:f9f2:c933%6(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.1.16(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 18 Aralçk 2026 Cuma 13:07:50
-   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 13:07:43
+   Lease Obtained. . . . . . . . . . : 18 Aralçk 2026 Cuma 20:07:24
+   Lease Expires . . . . . . . . . . : 20 Aralçk 2026 Pazar 20:06:56
    Default Gateway . . . . . . . . . : fe80::1%6
                                        192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
