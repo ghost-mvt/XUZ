@@ -26,15 +26,6 @@ Wireless LAN adapter Yerel Aß Baßlantçsç* 8:
    DHCP Enabled. . . . . . . . . . . : Yes
    Autoconfiguration Enabled . . . . : Yes
 
-Wireless LAN adapter Yerel Aß Baßlantçsç* 10:
-
-   Media State . . . . . . . . . . . : Media disconnected
-   Connection-specific DNS Suffix  . : 
-   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
-   Physical Address. . . . . . . . . : 1A-5E-0F-6F-80-A6
-   DHCP Enabled. . . . . . . . . . . : Yes
-   Autoconfiguration Enabled . . . . : Yes
-
 Ethernet adapter VMware Network Adapter VMnet1:
 
    Connection-specific DNS Suffix  . : 
@@ -45,8 +36,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:06:56
-   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:36:55
+   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 21:29:13
+   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 21:59:03
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -66,8 +57,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:06:56
-   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 20:36:55
+   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 21:29:13
+   Lease Expires . . . . . . . . . . : 19 Aralçk 2026 Cumartesi 21:59:03
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -88,8 +79,8 @@ Wireless LAN adapter Wi-Fi:
    Link-local IPv6 Address . . . . . : fe80::dea7:aea8:f9f2:c933%6(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.1.16(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 18 Aralçk 2026 Cuma 20:07:24
-   Lease Expires . . . . . . . . . . : 20 Aralçk 2026 Pazar 20:06:56
+   Lease Obtained. . . . . . . . . . : 19 Aralçk 2026 Cumartesi 21:29:12
+   Lease Expires . . . . . . . . . . : 20 Aralçk 2026 Pazar 21:29:11
    Default Gateway . . . . . . . . . : fe80::1%6
                                        192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
