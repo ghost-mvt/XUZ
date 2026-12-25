@@ -45,8 +45,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 22 Aralçk 2026 Salç 14:34:44
-   Lease Expires . . . . . . . . . . : 22 Aralçk 2026 Salç 15:04:44
+   Lease Obtained. . . . . . . . . . : 25 Aralçk 2026 Cuma 14:07:50
+   Lease Expires . . . . . . . . . . : 25 Aralçk 2026 Cuma 14:37:43
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -66,8 +66,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 22 Aralçk 2026 Salç 14:34:44
-   Lease Expires . . . . . . . . . . : 22 Aralçk 2026 Salç 15:04:44
+   Lease Obtained. . . . . . . . . . : 25 Aralçk 2026 Cuma 14:07:42
+   Lease Expires . . . . . . . . . . : 25 Aralçk 2026 Cuma 14:37:41
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -88,9 +88,10 @@ Wireless LAN adapter Wi-Fi:
    Link-local IPv6 Address . . . . . : fe80::6882:c58d:64fe:2d39%6(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.1.16(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 21 Aralçk 2026 Pazartesi 18:23:11
-   Lease Expires . . . . . . . . . . : 23 Aralçk 2026 Äarüamba 14:34:45
-   Default Gateway . . . . . . . . . : 192.168.1.1
+   Lease Obtained. . . . . . . . . . : 24 Aralçk 2026 Perüembe 16:57:20
+   Lease Expires . . . . . . . . . . : 26 Aralçk 2026 Cumartesi 14:07:43
+   Default Gateway . . . . . . . . . : fe80::1%6
+                                       192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
    DHCPv6 IAID . . . . . . . . . . . : 150130155
    DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-3F-FE-28-18-5E-0F-6F-80-A6
