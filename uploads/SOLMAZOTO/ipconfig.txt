@@ -36,8 +36,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 30 Aralçk 2026 Äarüamba 12:29:07
-   Lease Expires . . . . . . . . . . : 30 Aralçk 2026 Äarüamba 12:58:57
+   Lease Obtained. . . . . . . . . . : 30 Aralçk 2026 Äarüamba 21:54:01
+   Lease Expires . . . . . . . . . . : 30 Aralçk 2026 Äarüamba 22:23:46
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -57,8 +57,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 30 Aralçk 2026 Äarüamba 12:29:07
-   Lease Expires . . . . . . . . . . : 30 Aralçk 2026 Äarüamba 12:58:58
+   Lease Obtained. . . . . . . . . . : 30 Aralçk 2026 Äarüamba 21:53:58
+   Lease Expires . . . . . . . . . . : 30 Aralçk 2026 Äarüamba 22:23:46
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -79,8 +79,8 @@ Wireless LAN adapter Wi-Fi:
    Link-local IPv6 Address . . . . . : fe80::6882:c58d:64fe:2d39%6(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.1.18(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 30 Aralçk 2026 Äarüamba 12:29:08
-   Lease Expires . . . . . . . . . . : 31 Aralçk 2026 Perüembe 12:29:10
+   Lease Obtained. . . . . . . . . . : 30 Aralçk 2026 Äarüamba 21:53:49
+   Lease Expires . . . . . . . . . . : 31 Aralçk 2026 Perüembe 18:29:43
    Default Gateway . . . . . . . . . : fe80::1%6
                                        192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
