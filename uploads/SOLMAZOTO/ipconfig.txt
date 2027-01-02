@@ -45,8 +45,8 @@ Ethernet adapter VMware Network Adapter VMnet1:
    Link-local IPv6 Address . . . . . : fe80::58c1:e2eb:bc67:b4ca%4(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.101.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 1 Ocak 2027 Cuma 20:15:31
-   Lease Expires . . . . . . . . . . : 1 Ocak 2027 Cuma 20:45:31
+   Lease Obtained. . . . . . . . . . : 2 Ocak 2027 Cumartesi 15:13:19
+   Lease Expires . . . . . . . . . . : 2 Ocak 2027 Cumartesi 15:43:19
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.101.254
    DHCPv6 IAID . . . . . . . . . . . : 721440854
@@ -66,8 +66,8 @@ Ethernet adapter VMware Network Adapter VMnet8:
    Link-local IPv6 Address . . . . . : fe80::ec3a:7929:5e17:a561%11(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.237.1(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 1 Ocak 2027 Cuma 20:15:31
-   Lease Expires . . . . . . . . . . : 1 Ocak 2027 Cuma 20:45:31
+   Lease Obtained. . . . . . . . . . : 2 Ocak 2027 Cumartesi 15:13:19
+   Lease Expires . . . . . . . . . . : 2 Ocak 2027 Cumartesi 15:43:19
    Default Gateway . . . . . . . . . : 
    DHCP Server . . . . . . . . . . . : 192.168.237.254
    DHCPv6 IAID . . . . . . . . . . . : 738218070
@@ -88,8 +88,8 @@ Wireless LAN adapter Wi-Fi:
    Link-local IPv6 Address . . . . . : fe80::6882:c58d:64fe:2d39%6(Preferred) 
    IPv4 Address. . . . . . . . . . . : 192.168.1.18(Preferred) 
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
-   Lease Obtained. . . . . . . . . . : 1 Ocak 2027 Cuma 17:30:29
-   Lease Expires . . . . . . . . . . : 2 Ocak 2027 Cumartesi 20:15:32
+   Lease Obtained. . . . . . . . . . : 2 Ocak 2027 Cumartesi 15:13:27
+   Lease Expires . . . . . . . . . . : 3 Ocak 2027 Pazar 15:13:21
    Default Gateway . . . . . . . . . : fe80::1%6
                                        192.168.1.1
    DHCP Server . . . . . . . . . . . : 192.168.1.1
